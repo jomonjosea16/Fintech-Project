@@ -1,0 +1,44 @@
+{
+  "selected": "xgboost",
+  "selection": "training CV average precision",
+  "cv_scores": {
+    "logistic": 0.5021862994708683,
+    "random_forest": 0.5466709585630544,
+    "xgboost": 0.5522239750346227
+  },
+  "seed": 42,
+  "classification_threshold": 0.5,
+  "risk_thresholds": [
+    0.2,
+    0.5
+  ],
+  "features": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "model_sha256": "c8eb73019a141e35c5cf54289518d45ef821c38237782bcefb7983bc4a2fc4a1",
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "xgboost": "3.1.3"
+}

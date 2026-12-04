@@ -1,0 +1,4 @@
+model,TN,FP,FN,TP
+logistic,4554,119,996,331
+random_forest,4456,217,859,468
+xgboost,4461,212,861,466

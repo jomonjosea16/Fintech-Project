@@ -1,0 +1,9 @@
+{
+  "compiled": false,
+  "deployed": false,
+  "contract_tests_executed": false,
+  "transactions_executed": 0,
+  "reason": "No local Solidity compiler, Hardhat installation or Web3 dependency available.",
+  "confirmation_latency_ms": null,
+  "transaction_hashes": []
+}

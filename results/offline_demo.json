@@ -1,0 +1,15 @@
+{
+  "record": {
+    "reference": "OFFLINE-DEMO",
+    "probability": 0.05870572850108147,
+    "risk": 0,
+    "decision": "APPROVE",
+    "model_sha256": "c8eb73019a141e35c5cf54289518d45ef821c38237782bcefb7983bc4a2fc4a1",
+    "rule_version": "demo-v1"
+  },
+  "sha256": "91074d58a3a6a35bcf3eff43b1815c1a36570952f4b67706e91f355446403e93",
+  "offline_integrity_check": true,
+  "tamper_detected": true,
+  "transaction_hash": null,
+  "blockchain_executed": false
+}

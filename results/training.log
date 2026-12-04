@@ -1,0 +1,5 @@
+        model  accuracy  precision   recall       f1  roc_auc  average_precision    brier
+     logistic  0.814167   0.735556 0.249435 0.372538 0.730362           0.516695 0.143766
+random_forest  0.820667   0.683212 0.352675 0.465209 0.786283           0.572684 0.133050
+      xgboost  0.821167   0.687316 0.351168 0.464838 0.790544           0.578655 0.132614
+Selected by training CV: xgboost

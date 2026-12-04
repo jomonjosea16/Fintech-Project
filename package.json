@@ -1,0 +1,1 @@
+{"name":"credit-risk-demo","version":"1.0.0","private":true,"devDependencies":{"hardhat":"2.22.19","@nomicfoundation/hardhat-ethers":"3.0.8","ethers":"6.13.5"},"scripts":{"test":"hardhat test","node":"hardhat node","deploy":"hardhat run scripts/deploy.js --network localhost"}}
